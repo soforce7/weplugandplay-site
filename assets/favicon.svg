@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Plug &amp; Play, favicon (géométrie calée sur la grille de 16 px)</title>
+
+  <g fill="#16A192">
+    <path d="M28,16 L28,48 A4,4 0 0 0 34.22,51.33 L58.22,35.33 A4,4 0 0 0 58.22,28.67 L34.22,12.67 A4,4 0 0 0 28,16 Z"/>
+    <rect x="8" y="20" width="24" height="8" rx="4"/>
+    <rect x="8" y="36" width="24" height="8" rx="4"/>
+  </g>
+</svg>
