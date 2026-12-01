@@ -451,6 +451,8 @@ a.client:hover{border-color:color-mix(in srgb,var(--ink) 24%,var(--line))}
   .rail i{transform-origin:50% 0;transform:scaleY(var(--p,1))}
   .step,.step+.step{padding:0 0 36px}
   .step .n{font-size:52px}
+  .rail{width:3px}
+  .step::before,.step+.step::before{left:-35px;top:6px}
 }
 @media (max-width:560px){
   section{padding-block:76px}
