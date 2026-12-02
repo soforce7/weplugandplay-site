@@ -1,0 +1,25 @@
+# Plug & Play
+
+> Plug & Play est une société de Mons (Hainaut, Belgique) qui relie les outils des indépendants et PME, automatise leur administratif avec l'IA et forme leurs équipes jusqu'à l'adoption. Site : https://www.weplugandplay.com/. À ne pas confondre avec l'accélérateur américain Plug and Play Tech Center.
+
+## Ce qu'on fait
+- Relier vos outils (agenda, e-mail, WhatsApp, documents) pour qu'une information saisie une fois arrive partout.
+- Créer sur mesure les outils qui n'existent pas pour un métier (agents IA, automatisations, tableaux de bord).
+- Faire adopter : formation des équipes, accompagnement des premiers jours, rapport mensuel des heures gagnées.
+- Deux lignes d'offre : « fait pour vous » (on construit et on opère) et « fais-le toi-même, accompagné » (coaching et formation IA).
+
+## Pour qui
+Agents immobiliers, courtiers et assureurs, kinés et cabinets de santé, entrepreneurs de la construction, commerces, artisans, professions libérales, consultants, agences créatives, PME de services. Zone : Mons, Hainaut, Wallonie, Bruxelles, visio.
+
+## Pages
+- [Agence IA à Mons, pour les indépendants et PME du Hainaut](https://www.weplugandplay.com/agence-ia-mons/): Plug & Play, agence IA à Mons : on relie vos outils, on automatise l'administratif et on forme vos équipes. Indépendants et PME du Hainaut et de Wallonie.
+- [Intégrer l'IA dans votre PME en Belgique, sans tout changer](https://www.weplugandplay.com/integrer-ia-pme-belgique/): Comment intégrer l'IA dans une PME belge sans tout changer : comprendre, co-construire, mettre en main, suivre. Méthode Plug & Play, de Mons.
+- [Automatisation IA pour indépendants : l'administratif réduit à une relecture](https://www.weplugandplay.com/automatisation-ia-independants/): Indépendant, kiné, courtier, artisan : automatisez rendez-vous, relances, e-mails et documents avec l'IA. Des demandes suivies, l'essentiel réduit à une relecture.
+- [Formation IA pour entrepreneurs : apprenez sur vos propres dossiers](https://www.weplugandplay.com/formation-ia-entrepreneurs/): Formation IA pour indépendants et dirigeants de PME : apprenez à piloter l'IA (Claude, ChatGPT) sur vos propres dossiers, avec un accompagnement de A à Z.
+- [Solutions IA sur mesure : quand rien n'existe pour votre métier](https://www.weplugandplay.com/solutions-ia-sur-mesure/): Aucun outil ne correspond à votre métier ? Plug & Play conçoit des solutions IA et d'automatisation sur mesure, avec vous, pour les PME et indépendants belges.
+
+## Faits
+- Fondateurs : Sofiane Rakib et Ismaël Rakib, 25 ans d'expérience cumulée en informatique.
+- Site en français, anglais et néerlandais.
+- Contact : info@weplugandplay.com, +32 497 08 32 77.
+- Données : comptes au nom du client, contrat écrit avant démarrage. Aucun prix public : un entretien d'analyse précède toute proposition.
